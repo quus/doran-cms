@@ -1,0 +1,70 @@
+{
+  "Navigation": {
+    "home": "홈",
+    "blog": "블로그",
+    "docs": "문서"
+  },
+  "HomePage": {
+    "subtitle": "우리 가족의 이야기",
+    "recentPosts": "최근 글",
+    "viewAllPosts": "모든 글 보기 →",
+    "driveNotConfigured": "Google Drive가 아직 구성되지 않았습니다. 구성 후 최근 글이 여기에 표시됩니다.",
+    "noPostsFound": "블로그 글이 없습니다. Google Drive 블로그 폴더에 마크다운 파일을 추가하세요.",
+    "blogTitle": "블로그",
+    "blogDescription": "일상의 이야기와 생각을 기록합니다",
+    "docsTitle": "문서",
+    "docsDescription": "유용한 정보와 문서를 정리합니다"
+  },
+  "BlogPage": {
+    "title": "블로그",
+    "description": "{siteName} 팀의 생각, 이야기, 인사이트",
+    "noPostsYet": "아직 글이 없습니다",
+    "checkBackSoon": "곧 새로운 콘텐츠를 확인해 주세요!"
+  },
+  "BlogPost": {
+    "backToAllPosts": "모든 글로 돌아가기",
+    "postNotFound": "글을 찾을 수 없음"
+  },
+  "DocsPage": {
+    "title": "문서",
+    "description": "{siteName} 지식 베이스에 오신 것을 환영합니다. 주제별로 정리된 가이드, 레시피, 문서 컬렉션을 둘러보세요.",
+    "document": "문서 1개",
+    "documents": "문서 {count}개",
+    "noDocsFound": "문서를 찾을 수 없습니다. Google Drive가 구성되어 있고 문서가 포함되어 있는지 확인하세요.",
+    "errorLoading": "문서를 불러올 수 없습니다. Google Drive가 올바르게 구성되어 있는지 확인하세요."
+  },
+  "DocsDetail": {
+    "published": "발행일",
+    "updated": "수정일",
+    "by": "작성자: {author}",
+    "previous": "이전",
+    "next": "다음",
+    "errorTitle": "문서 로딩 오류",
+    "errorDescription": "이 문서를 불러올 수 없습니다. 나중에 다시 시도해 주세요.",
+    "backToDocs": "문서로 돌아가기",
+    "notFoundTitle": "찾을 수 없음 - {siteName}"
+  },
+  "NotFound": {
+    "title": "페이지를 찾을 수 없습니다",
+    "description": "찾으시는 페이지가 존재하지 않거나 이동되었습니다.",
+    "backHome": "홈으로 돌아가기"
+  },
+  "Footer": {
+    "copyright": "© 2024 {siteName}. All rights reserved."
+  },
+  "Sidebar": {
+    "documentation": "문서"
+  },
+  "TableOfContents": {
+    "onThisPage": "이 페이지에서"
+  },
+  "Metadata": {
+    "defaultDescription": "우리 가족 홈페이지"
+  },
+  "Common": {
+    "home": "홈",
+    "blog": "블로그",
+    "docs": "문서",
+    "error": "오류"
+  }
+}

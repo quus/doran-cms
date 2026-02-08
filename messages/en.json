@@ -1,0 +1,70 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "blog": "Blog",
+    "docs": "Docs"
+  },
+  "HomePage": {
+    "subtitle": "Our family stories",
+    "recentPosts": "Recent Posts",
+    "viewAllPosts": "View all posts →",
+    "driveNotConfigured": "Google Drive is not configured yet. Recent posts will appear here once configured.",
+    "noPostsFound": "No blog posts found. Add some Markdown files to your Google Drive blog folder.",
+    "blogTitle": "Blog",
+    "blogDescription": "Stories and thoughts from everyday life",
+    "docsTitle": "Docs",
+    "docsDescription": "Useful information and documents organized"
+  },
+  "BlogPage": {
+    "title": "Blog",
+    "description": "Thoughts, stories, and insights from the {siteName} team",
+    "noPostsYet": "No posts yet",
+    "checkBackSoon": "Check back soon for new content!"
+  },
+  "BlogPost": {
+    "backToAllPosts": "Back to all posts",
+    "postNotFound": "Post Not Found"
+  },
+  "DocsPage": {
+    "title": "Documentation",
+    "description": "Welcome to the {siteName} knowledge base. Browse through our collection of guides, recipes, and documentation organized by topic.",
+    "document": "1 document",
+    "documents": "{count} documents",
+    "noDocsFound": "No documentation found. Make sure your Google Drive is configured and contains docs.",
+    "errorLoading": "Unable to load documentation at this time. Please ensure your Google Drive is properly configured."
+  },
+  "DocsDetail": {
+    "published": "Published",
+    "updated": "Updated",
+    "by": "By {author}",
+    "previous": "Previous",
+    "next": "Next",
+    "errorTitle": "Error Loading Document",
+    "errorDescription": "Unable to load this document. Please try again later.",
+    "backToDocs": "Back to Documentation",
+    "notFoundTitle": "Not Found - {siteName}"
+  },
+  "NotFound": {
+    "title": "Page Not Found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "backHome": "Go back home"
+  },
+  "Footer": {
+    "copyright": "© 2024 {siteName}. All rights reserved."
+  },
+  "Sidebar": {
+    "documentation": "Documentation"
+  },
+  "TableOfContents": {
+    "onThisPage": "On This Page"
+  },
+  "Metadata": {
+    "defaultDescription": "Our family homepage"
+  },
+  "Common": {
+    "home": "Home",
+    "blog": "Blog",
+    "docs": "Docs",
+    "error": "Error"
+  }
+}

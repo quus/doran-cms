@@ -1,0 +1,70 @@
+{
+  "Navigation": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "docs": "ドキュメント"
+  },
+  "HomePage": {
+    "subtitle": "私たちの家族の物語",
+    "recentPosts": "最近の記事",
+    "viewAllPosts": "すべての記事を見る →",
+    "driveNotConfigured": "Google Driveがまだ設定されていません。設定後、最近の記事がここに表示されます。",
+    "noPostsFound": "ブログ記事が見つかりません。Google Driveのブログフォルダにマークダウンファイルを追加してください。",
+    "blogTitle": "ブログ",
+    "blogDescription": "日常の話と考えを記録します",
+    "docsTitle": "ドキュメント",
+    "docsDescription": "役立つ情報とドキュメントを整理します"
+  },
+  "BlogPage": {
+    "title": "ブログ",
+    "description": "{siteName}チームの考え、ストーリー、インサイト",
+    "noPostsYet": "まだ記事がありません",
+    "checkBackSoon": "新しいコンテンツをお楽しみに！"
+  },
+  "BlogPost": {
+    "backToAllPosts": "すべての記事に戻る",
+    "postNotFound": "記事が見つかりません"
+  },
+  "DocsPage": {
+    "title": "ドキュメント",
+    "description": "{siteName}のナレッジベースへようこそ。トピック別に整理されたガイド、レシピ、ドキュメントのコレクションをご覧ください。",
+    "document": "ドキュメント1件",
+    "documents": "ドキュメント{count}件",
+    "noDocsFound": "ドキュメントが見つかりません。Google Driveが設定されており、ドキュメントが含まれていることを確認してください。",
+    "errorLoading": "現在ドキュメントを読み込めません。Google Driveが正しく設定されていることを確認してください。"
+  },
+  "DocsDetail": {
+    "published": "公開日",
+    "updated": "更新日",
+    "by": "著者: {author}",
+    "previous": "前へ",
+    "next": "次へ",
+    "errorTitle": "ドキュメント読み込みエラー",
+    "errorDescription": "このドキュメントを読み込めません。後でもう一度お試しください。",
+    "backToDocs": "ドキュメントに戻る",
+    "notFoundTitle": "見つかりません - {siteName}"
+  },
+  "NotFound": {
+    "title": "ページが見つかりません",
+    "description": "お探しのページは存在しないか、移動されました。",
+    "backHome": "ホームに戻る"
+  },
+  "Footer": {
+    "copyright": "© 2024 {siteName}. All rights reserved."
+  },
+  "Sidebar": {
+    "documentation": "ドキュメント"
+  },
+  "TableOfContents": {
+    "onThisPage": "このページの内容"
+  },
+  "Metadata": {
+    "defaultDescription": "私たちの家族のホームページ"
+  },
+  "Common": {
+    "home": "ホーム",
+    "blog": "ブログ",
+    "docs": "ドキュメント",
+    "error": "エラー"
+  }
+}
